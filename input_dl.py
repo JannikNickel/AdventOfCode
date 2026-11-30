@@ -22,6 +22,7 @@ PATHS = {
     2023: "2023/input/",
     2024: "2024/input/",
     2025: "2025/input/",
+    2026: "2026/input/",
 }
 
 ANSI_ESC_INFO = "\x1B[90m"
