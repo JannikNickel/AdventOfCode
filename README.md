@@ -4,7 +4,7 @@ Solutions for [Advent of Code](https://adventofcode.com/).
 ## Progress
 | Year | Stars | Language |
 |------|-------|----------|
-| [2026](/2026) | In progress  | C#       |
+| [2026](/2026) | 24 / 24 ⭐  | C#       |
 | [2025](/2025) | 24 / 24 ⭐  | F#       |
 | [2024](/2024) | 50 / 50 ⭐  | F#       |
 | [2023](/2023) | 50 / 50 ⭐  | Python   |
